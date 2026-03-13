@@ -1,6 +1,7 @@
 package kr.ac.inhatc.cs.b_2026031301;
 
 import android.os.Bundle;
+import android.util.Log;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +21,7 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        Log.d("MainActivity", "onCreate 메서드가 실행되었다.");
+
     }
 }
